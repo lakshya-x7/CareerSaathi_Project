@@ -1,0 +1,2170 @@
+.dashboard-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 75% 10%,
+      rgba(124,58,237,0.13),
+      transparent 30%
+    ),
+    #070b18;
+  color: white;
+}
+
+/* NAV */
+
+.dashboard-nav {
+  height: 75px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+  background: rgba(7,11,24,0.8);
+  backdrop-filter: blur(15px);
+}
+
+.dashboard-logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.dashboard-logo > span:first-child {
+  color: #8b5cf6;
+  margin-right: 7px;
+}
+
+.dashboard-logo span:last-child {
+  color: #8b5cf6;
+}
+
+.dashboard-nav-links {
+  display: flex;
+  gap: 10px;
+}
+
+.dashboard-nav-links button,
+.profile-button {
+  border: none;
+  background: transparent;
+  color: #7f8ba3;
+  padding: 9px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.dashboard-nav-links button:hover,
+.dashboard-nav-links button.active {
+  color: white;
+  background: rgba(255,255,255,0.06);
+}
+
+.profile-button {
+  color: white;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+
+/* MAIN */
+
+.dashboard-main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 55px 30px 100px;
+}
+
+
+/* WELCOME */
+
+.dashboard-welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 190px;
+  padding: 35px 40px;
+  border-radius: 25px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background:
+    linear-gradient(
+      120deg,
+      rgba(124,58,237,0.10),
+      rgba(34,211,238,0.04)
+    );
+  overflow: hidden;
+}
+
+.welcome-badge {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.dashboard-welcome h1 {
+  font-size: 36px;
+  letter-spacing: -1px;
+}
+
+.dashboard-welcome h1 span {
+  background: linear-gradient(
+    90deg,
+    #a78bfa,
+    #22d3ee
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dashboard-welcome p {
+  color: #818ca2;
+  margin-top: 10px;
+}
+
+.welcome-orb {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  color: #a78bfa;
+  background:
+    radial-gradient(
+      circle,
+      rgba(139,92,246,0.25),
+      rgba(139,92,246,0.02)
+    );
+  box-shadow:
+    0 0 80px rgba(124,58,237,0.18);
+  animation: orbFloat 4s ease-in-out infinite;
+}
+
+
+/* PROGRESS */
+
+.progress-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.progress-card {
+  padding: 22px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.07);
+  background: rgba(255,255,255,0.035);
+}
+
+.progress-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.progress-card-top span {
+  font-size: 23px;
+}
+
+.progress-card-top small {
+  color: #626d83;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.progress-card h2 {
+  font-size: 30px;
+  margin: 17px 0 12px;
+}
+
+.mini-progress {
+  height: 5px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.07);
+}
+
+.mini-progress div {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg,
+    #7c3aed,
+    #22d3ee
+  );
+  transition: width 0.8s ease;
+}
+
+.progress-card p {
+  color: #69758b;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+
+/* SAATHI */
+
+.saathi-dashboard-card {
+  margin-top: 22px;
+  padding: 35px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background:
+    radial-gradient(
+      circle at 20% 50%,
+      rgba(124,58,237,0.16),
+      transparent 45%
+    ),
+    rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.saathi-mini-avatar {
+  width: 110px;
+  height: 130px;
+  border-radius: 60px 60px 30px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(
+    145deg,
+    #171e38,
+    #0b1021
+  );
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.mini-face {
+  width: 55px;
+  height: 68px;
+  border-radius: 50%;
+  background: linear-gradient(
+    145deg,
+    #e4efff,
+    #8da2c8
+  );
+  position: relative;
+}
+
+.mini-face span {
+  width: 7px;
+  height: 10px;
+  border-radius: 50%;
+  background: #10182c;
+  position: absolute;
+  top: 25px;
+}
+
+.mini-face span:first-child {
+  left: 13px;
+}
+
+.mini-face span:nth-child(2) {
+  right: 13px;
+}
+
+.mini-face i {
+  width: 15px;
+  height: 7px;
+  border-bottom: 2px solid #28344e;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 14px;
+  left: 20px;
+}
+
+.saathi-message {
+  max-width: 650px;
+}
+
+.saathi-label {
+  color: #8d99b0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.saathi-label span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #22d3ee;
+  box-shadow: 0 0 10px #22d3ee;
+}
+
+.saathi-message h2 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+.saathi-message p {
+  color: #808ba1;
+  line-height: 1.6;
+  margin: 10px 0 20px;
+  font-size: 14px;
+}
+
+.start-assessment-btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #2563eb
+  );
+}
+
+
+/* COLUMNS */
+
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.dashboard-box {
+  padding: 27px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.07);
+}
+
+.box-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.box-header > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.box-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(139,92,246,0.1);
+}
+
+.box-header h3 {
+  font-size: 15px;
+}
+
+.box-header p {
+  color: #667188;
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.box-header button {
+  border: none;
+  background: none;
+  color: #9d8cff;
+  cursor: pointer;
+}
+
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.tag-container span {
+  padding: 8px 12px;
+  border-radius: 20px;
+  color: #b7c0d2;
+  font-size: 11px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.07);
+}
+
+.empty-text {
+  color: #69758b;
+  font-size: 12px;
+}
+
+
+/* QUICK */
+
+.quick-section {
+  margin-top: 75px;
+}
+
+.quick-heading h2 {
+  font-size: 30px;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.quick-card {
+  text-align: left;
+  padding: 27px;
+  min-height: 190px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: 0.3s;
+}
+
+.quick-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(139,92,246,0.35);
+}
+
+.quick-card > div {
+  font-size: 30px;
+}
+
+.quick-card h3 {
+  margin-top: 18px;
+}
+
+.quick-card p {
+  color: #748097;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+.quick-card span {
+  display: block;
+  margin-top: 15px;
+  color: #a78bfa;
+  font-size: 12px;
+}
+
+
+/* ANIMATION */
+
+@keyframes orbFloat {
+  0%,100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+  .dashboard-nav-links {
+    display: none;
+  }
+
+  .progress-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .quick-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .dashboard-main {
+    padding: 30px 15px 70px;
+  }
+
+  .dashboard-welcome {
+    padding: 25px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 27px;
+  }
+
+  .welcome-orb {
+    display: none;
+  }
+
+  .progress-grid,
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .saathi-dashboard-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   DASHBOARD ROADMAP PROGRESS
+========================================= */
+
+.dashboard-roadmap-section {
+  margin-top: 42px;
+}
+
+.dashboard-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.section-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 7px;
+}
+
+.dashboard-section-heading h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.dashboard-section-heading p {
+  margin: 7px 0 0;
+  opacity: 0.6;
+}
+
+.dashboard-section-heading select {
+  min-width: 210px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: inherit;
+  outline: none;
+  cursor: pointer;
+}
+
+
+/* =========================================
+   ROADMAP CARD
+========================================= */
+
+.dashboard-roadmap-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+
+  padding: 30px;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.08),
+      rgba(255,255,255,0.035)
+    );
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.22);
+
+  backdrop-filter: blur(18px);
+
+  transition: 0.3s ease;
+}
+
+.dashboard-roadmap-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(120,160,255,0.35);
+}
+
+
+/* LEFT */
+
+.roadmap-card-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 300px;
+}
+
+.roadmap-career-icon {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  font-size: 28px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(120,150,255,0.22),
+      rgba(180,100,255,0.16)
+    );
+
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.roadmap-mini-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  opacity: 0.5;
+}
+
+.roadmap-card-left h3 {
+  margin: 5px 0;
+  font-size: 22px;
+}
+
+.roadmap-card-left p {
+  margin: 0;
+  opacity: 0.58;
+  font-size: 14px;
+}
+
+
+/* PROGRESS AREA */
+
+.roadmap-progress-area {
+  flex: 1;
+  max-width: 650px;
+}
+
+.roadmap-progress-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.roadmap-progress-top strong {
+  font-size: 18px;
+  opacity: 1;
+}
+
+.dashboard-progress-bar {
+  height: 11px;
+  width: 100%;
+
+  border-radius: 99px;
+
+  overflow: hidden;
+
+  background: rgba(255,255,255,0.08);
+}
+
+.dashboard-progress-fill {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #6c7cff,
+      #a96cff
+    );
+
+  box-shadow:
+    0 0 18px rgba(120,120,255,0.35);
+
+  transition:
+    width 0.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.roadmap-progress-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-top: 15px;
+}
+
+.roadmap-progress-bottom span {
+  font-size: 13px;
+  opacity: 0.55;
+}
+
+.roadmap-progress-bottom button {
+  border: none;
+  background: transparent;
+
+  color: inherit;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.roadmap-progress-bottom button:hover {
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   CAREER MATCHES
+========================================= */
+
+.dashboard-careers {
+  margin-top: 55px;
+}
+
+.view-all-btn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.dashboard-career-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.dashboard-career-card {
+  padding: 22px;
+
+  border-radius: 20px;
+
+  background:
+    rgba(255,255,255,0.045);
+
+  border:
+    1px solid rgba(255,255,255,0.09);
+
+  transition: 0.3s ease;
+}
+
+.dashboard-career-card:hover {
+  transform: translateY(-5px);
+
+  background:
+    rgba(255,255,255,0.065);
+
+  border-color:
+    rgba(130,150,255,0.3);
+}
+
+.career-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.career-mini-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: rgba(255,255,255,0.07);
+
+  font-size: 21px;
+}
+
+.career-card-top > span {
+  font-size: 12px;
+  font-weight: 800;
+  opacity: 0.7;
+}
+
+.dashboard-career-card h3 {
+  margin: 18px 0 13px;
+  font-size: 18px;
+}
+
+.mini-match-bar {
+  height: 5px;
+
+  border-radius: 99px;
+
+  background: rgba(255,255,255,0.08);
+
+  overflow: hidden;
+}
+
+.mini-match-bar div {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #6c7cff,
+      #a96cff
+    );
+}
+
+.dashboard-career-card button {
+  margin-top: 17px;
+
+  border: none;
+
+  background: transparent;
+
+  color: inherit;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   INSIGHTS
+========================================= */
+
+.dashboard-insights {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px;
+
+  margin-top: 50px;
+}
+
+.insight-box {
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background:
+    rgba(255,255,255,0.045);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.insight-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.insight-heading > span {
+  font-size: 25px;
+}
+
+.insight-heading h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.tag-container {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 9px;
+
+  margin-top: 20px;
+}
+
+.tag-container span {
+  padding: 8px 13px;
+
+  border-radius: 99px;
+
+  background:
+    rgba(255,255,255,0.07);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  font-size: 12px;
+
+  opacity: 0.8;
+}
+
+
+/* =========================================
+   QUICK ACTIONS
+========================================= */
+
+.dashboard-actions {
+  margin-top: 55px;
+}
+
+.dashboard-actions h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.action-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 15px;
+}
+
+.action-grid button {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  padding: 19px;
+
+  border-radius: 17px;
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  background:
+    rgba(255,255,255,0.04);
+
+  color: inherit;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.action-grid button:hover {
+  transform: translateY(-3px);
+
+  background:
+    rgba(255,255,255,0.07);
+}
+
+.action-grid button > span {
+  font-size: 23px;
+}
+
+.action-grid button div {
+  flex: 1;
+}
+
+.action-grid strong {
+  display: block;
+  font-size: 14px;
+}
+
+.action-grid small {
+  display: block;
+  margin-top: 4px;
+  opacity: 0.5;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.dashboard-footer {
+  margin-top: 70px;
+
+  padding: 28px 7%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  border-top:
+    1px solid rgba(255,255,255,0.08);
+
+  opacity: 0.7;
+}
+
+.dashboard-footer strong {
+  display: block;
+}
+
+.dashboard-footer span {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .dashboard-roadmap-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .roadmap-progress-area {
+    max-width: none;
+  }
+
+  .dashboard-career-grid,
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-insights {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .dashboard-section-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .dashboard-section-heading select {
+    width: 100%;
+  }
+
+  .roadmap-card-left {
+    min-width: 0;
+  }
+
+  .roadmap-progress-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-footer {
+    flex-direction: column;
+  }
+
+}
+
+/* =========================================
+   DASHBOARD FIX - STAT CARDS
+========================================= */
+
+.dashboard-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 80% 10%,
+      rgba(90, 70, 180, 0.10),
+      transparent 35%
+    ),
+    #070a17;
+  color: #ffffff;
+}
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 0 40px 70px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   WELCOME SECTION FIX
+========================================= */
+
+.dashboard-welcome {
+  position: relative;
+  min-height: 220px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 45px 46px;
+
+  margin-top: 0;
+
+  border-radius: 28px;
+
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(99, 102, 241, 0.16),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      rgba(25, 22, 65, 0.95),
+      rgba(15, 20, 45, 0.95)
+    );
+
+  border: 1px solid rgba(150, 150, 255, 0.16);
+
+  box-sizing: border-box;
+}
+
+.dashboard-welcome h1 {
+  margin: 8px 0 10px;
+
+  font-size: 40px;
+  line-height: 1.15;
+
+  font-weight: 800;
+}
+
+.dashboard-welcome h1 span {
+  color: #8d72ff;
+}
+
+.dashboard-welcome p {
+  margin: 0;
+
+  color: rgba(255,255,255,0.62);
+
+  font-size: 16px;
+}
+
+.welcome-small {
+  font-size: 13px !important;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+
+  color: #9290c7 !important;
+}
+
+.welcome-orbit {
+  width: 90px;
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 28px;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(140,110,255,0.28),
+      rgba(100,80,200,0.04)
+    );
+
+  box-shadow:
+    0 0 50px rgba(110,90,255,0.2);
+}
+
+
+/* =========================================
+   STAT CARDS
+========================================= */
+
+.dashboard-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 18px;
+
+  margin-top: 25px;
+
+  width: 100%;
+}
+
+
+.dashboard-stat-card {
+  min-height: 115px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  padding: 22px;
+
+  box-sizing: border-box;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.065),
+      rgba(255,255,255,0.025)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.09);
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,0.16);
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.dashboard-stat-card:hover {
+  transform: translateY(-5px);
+
+  border-color:
+    rgba(130,120,255,0.35);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.085),
+      rgba(255,255,255,0.035)
+    );
+}
+
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  font-size: 23px;
+
+  background:
+    rgba(110,100,220,0.13);
+
+  border:
+    1px solid rgba(140,130,255,0.15);
+}
+
+
+.dashboard-stat-card div:last-child {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+
+.dashboard-stat-card span {
+  font-size: 12px;
+
+  color: rgba(255,255,255,0.52);
+
+  font-weight: 600;
+}
+
+
+.dashboard-stat-card strong {
+  font-size: 21px;
+
+  font-weight: 800;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   ROADMAP SECTION SPACING
+========================================= */
+
+.dashboard-roadmap-section {
+  margin-top: 48px !important;
+}
+
+
+/* =========================================
+   ROADMAP HEADING
+========================================= */
+
+.dashboard-section-heading {
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 25px;
+
+  margin-bottom: 22px;
+}
+
+.dashboard-section-heading h2 {
+  margin: 0;
+
+  font-size: 30px;
+
+  font-weight: 800;
+}
+
+.dashboard-section-heading p {
+  margin: 7px 0 0;
+
+  color: rgba(255,255,255,0.55);
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   ROADMAP SELECT
+========================================= */
+
+.dashboard-section-heading select {
+  min-width: 245px;
+
+  padding: 14px 17px;
+
+  border-radius: 14px;
+
+  border:
+    1px solid rgba(255,255,255,0.12);
+
+  background:
+    rgba(255,255,255,0.055);
+
+  color: #ffffff;
+
+  font-size: 14px;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+.dashboard-section-heading select option {
+  background: #111426;
+
+  color: #ffffff;
+}
+
+
+/* =========================================
+   ROADMAP CARD
+========================================= */
+
+.dashboard-roadmap-card {
+  width: 100%;
+
+  min-height: 155px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 40px;
+
+  padding: 30px 34px;
+
+  box-sizing: border-box;
+
+  border-radius: 24px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.07),
+      rgba(255,255,255,0.035)
+    );
+
+  border:
+    1px solid rgba(255,255,255,0.10);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.20);
+}
+
+
+.roadmap-card-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  min-width: 320px;
+}
+
+
+.roadmap-career-icon {
+  width: 65px;
+  height: 65px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  font-size: 28px;
+
+  background:
+    rgba(110,90,220,0.20);
+
+  border:
+    1px solid rgba(150,130,255,0.20);
+}
+
+
+.roadmap-mini-label {
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.7px;
+
+  color: rgba(255,255,255,0.48);
+}
+
+
+.roadmap-card-left h3 {
+  margin: 5px 0;
+
+  font-size: 22px;
+}
+
+
+.roadmap-card-left p {
+  margin: 0;
+
+  font-size: 13px;
+
+  color: rgba(255,255,255,0.55);
+}
+
+
+.roadmap-progress-area {
+  flex: 1;
+
+  max-width: 700px;
+}
+
+
+.roadmap-progress-top {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 10px;
+
+  font-size: 13px;
+
+  color: rgba(255,255,255,0.68);
+}
+
+
+.roadmap-progress-top strong {
+  font-size: 20px;
+
+  color: #ffffff;
+}
+
+
+.dashboard-progress-bar {
+  width: 100%;
+
+  height: 10px;
+
+  overflow: hidden;
+
+  border-radius: 99px;
+
+  background:
+    rgba(255,255,255,0.08);
+}
+
+
+.dashboard-progress-fill {
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #6d72ff,
+      #a76cff
+    );
+
+  transition:
+    width 0.7s ease;
+}
+
+
+.roadmap-progress-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-top: 14px;
+}
+
+
+.roadmap-progress-bottom span {
+  font-size: 12px;
+
+  color: rgba(255,255,255,0.50);
+}
+
+
+.roadmap-progress-bottom button {
+  border: none;
+
+  background: transparent;
+
+  color: #ffffff;
+
+  font-size: 13px;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition: 0.2s ease;
+}
+
+
+.roadmap-progress-bottom button:hover {
+  transform: translateX(4px);
+
+  color: #a997ff;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .dashboard-stats {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-roadmap-card {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .roadmap-progress-area {
+    max-width: none;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .dashboard-content {
+    padding: 0 18px 50px;
+  }
+
+  .dashboard-welcome {
+    padding: 30px 25px;
+
+    min-height: 190px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 30px;
+  }
+
+  .welcome-orbit {
+    display: none;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-section-heading {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+  .dashboard-section-heading select {
+    width: 100%;
+  }
+
+  .roadmap-card-left {
+    min-width: 0;
+  }
+
+  .roadmap-progress-bottom {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+}
+
+/* =================================
+   DASHBOARD PROFILE AVATAR
+================================= */
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashboard-avatar {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 2px solid rgba(167, 139, 250, 0.55);
+  background: rgba(255, 255, 255, 0.06);
+
+  cursor: pointer;
+  flex-shrink: 0;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.dashboard-avatar img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.dashboard-avatar:hover {
+  transform: translateY(-2px) scale(1.05);
+  border-color: rgba(34, 211, 238, 0.8);
+  box-shadow: 0 0 22px rgba(124, 58, 237, 0.3);
+}
+
+
+/* ==========================================
+   CAREERSAATHI — LIGHT BLUE DASHBOARD THEME
+   Paste at the END of Dashboard.css
+========================================== */
+html[data-theme="light"] {
+.dashboard-page {
+  background: #f3f6ff !important;
+  color: #172554 !important;
+  min-height: 100vh;
+}
+
+.dashboard-nav {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid #dbe5f5 !important;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.06);
+}
+
+.dashboard-logo,
+.dashboard-welcome h1,
+.dashboard-stat-card strong,
+.dashboard-box h3,
+.insight-heading h3 {
+  color: #172554;
+}
+
+.dashboard-logo span,
+.dashboard-logo > span:first-child {
+  color: #2563eb !important;
+}
+
+.dashboard-nav-links button {
+  color: #475569 !important;
+  border-radius: 10px;
+}
+
+.dashboard-nav-links button:hover,
+.dashboard-nav-links button.active {
+  color: #1d4ed8 !important;
+  background: #dbeafe !important;
+}
+
+.dashboard-user strong {
+  color: #172554 !important;
+}
+
+.dashboard-user span {
+  color: #64748b !important;
+}
+
+.dashboard-content {
+  color: #172554;
+}
+
+.dashboard-welcome,
+.dashboard-stat-card,
+.dashboard-box,
+.dashboard-insights .insight-box,
+.quick-card,
+.progress-card,
+.dashboard-career-card,
+.saathi-dashboard-card {
+  background: #ffffff !important;
+  border: 1px solid #dbe5f5 !important;
+  box-shadow: 0 8px 28px rgba(37, 99, 235, 0.06);
+  color: #172554 !important;
+}
+
+.dashboard-welcome h1 span {
+  background: linear-gradient(90deg, #2563eb, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dashboard-welcome p,
+.dashboard-stat-card span,
+.dashboard-box p,
+.insight-box p,
+.quick-card small,
+.progress-card p {
+  color: #64748b !important;
+}
+
+.dashboard-stat-card:hover,
+.dashboard-box:hover,
+.quick-card:hover,
+.progress-card:hover,
+.dashboard-career-card:hover {
+  border-color: #93c5fd !important;
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.12);
+}
+
+.stat-icon,
+.box-icon {
+  background: #eff6ff !important;
+  border: 1px solid #dbeafe !important;
+}
+
+.tag-container span {
+  background: #eff6ff !important;
+  border: 1px solid #dbeafe !important;
+  color: #1d4ed8 !important;
+}
+
+.mini-progress,
+.mini-match-bar {
+  background: #e2e8f0 !important;
+}
+
+.mini-progress div,
+.mini-match-bar div {
+  background: linear-gradient(90deg, #2563eb, #38bdf8) !important;
+}
+
+.dashboard-page button {
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-footer {
+  color: #64748b;
+  border-top: 1px solid #dbe5f5;
+}
+
+.dashboard-footer strong {
+  color: #1d4ed8;
+}
+
+.dashboard-avatar {
+  border-color: #dbeafe;
+}
+}
+
+
+/* ==========================================
+   CAREERSAATHI — DASHBOARD DARK MODE
+========================================== */
+
+html[data-theme="dark"] .dashboard-page {
+  --dash-bg: #080f20;
+  --dash-card: #131e32;
+  --dash-border: #26354d;
+  --dash-text: #f1f5f9;
+  --dash-muted: #94a3b8;
+  --dash-accent: #60a5fa;
+
+  background: radial-gradient(
+    circle at 80% 10%,
+    rgba(37, 99, 235, 0.12),
+    transparent 35%
+  ), var(--dash-bg) !important;
+
+  color: var(--dash-text) !important;
+}
+
+/* NAVIGATION */
+
+html[data-theme="dark"] .dashboard-nav {
+  background: rgba(15, 23, 42, 0.96) !important;
+  border-color: #26354d !important;
+}
+
+html[data-theme="dark"] .dashboard-logo {
+  color: var(--dash-text) !important;
+}
+
+html[data-theme="dark"] .dashboard-logo span {
+  color: var(--dash-accent) !important;
+}
+
+html[data-theme="dark"] .dashboard-nav-links button {
+  color: #94a3b8 !important;
+}
+
+html[data-theme="dark"] .dashboard-nav-links button:hover,
+html[data-theme="dark"] .dashboard-nav-links button.active {
+  background: #1e3a5f !important;
+  color: #93c5fd !important;
+}
+
+html[data-theme="dark"] .dashboard-user strong {
+  color: var(--dash-text) !important;
+}
+
+html[data-theme="dark"] .dashboard-user span {
+  color: var(--dash-muted) !important;
+}
+
+html[data-theme="dark"] .dashboard-avatar {
+  background: #17243b !important;
+  border-color: #334155 !important;
+}
+
+/* MAIN CONTENT */
+
+html[data-theme="dark"] .dashboard-content {
+  color: var(--dash-text) !important;
+}
+
+/* WELCOME SECTION */
+
+html[data-theme="dark"] .dashboard-welcome {
+  background: radial-gradient(
+    circle at 80% 20%,
+    rgba(37, 99, 235, 0.18),
+    transparent 40%
+  ), linear-gradient(
+    135deg,
+    #142440,
+    #101a2e
+  ) !important;
+
+  border-color: var(--dash-border) !important;
+}
+
+html[data-theme="dark"] .dashboard-welcome h1 {
+  color: #f8fafc !important;
+}
+
+html[data-theme="dark"] .dashboard-welcome h1 span {
+  background: linear-gradient(
+    90deg, #60a5fa, #22d3ee
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html[data-theme="dark"] .welcome-small {
+  color: #93c5fd !important;
+}
+
+html[data-theme="dark"] .welcome-orbit {
+  background: radial-gradient(
+    circle,
+    #1e3a5f,
+    #101a2e
+  ) !important;
+
+  color: #60a5fa !important;
+  box-shadow: 0 0 50px rgba(37,99,235,0.2);
+}
+
+/* ALL DASHBOARD CARDS */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-stat-card,
+  .dashboard-roadmap-card,
+  .dashboard-career-card,
+  .dashboard-box,
+  .insight-box,
+  .progress-card,
+  .quick-card,
+  .saathi-dashboard-card,
+  .action-grid button
+) {
+  background: var(--dash-card) !important;
+  border: 1px solid var(--dash-border) !important;
+  color: var(--dash-text) !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
+
+/* CARD HOVER */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-stat-card,
+  .dashboard-roadmap-card,
+  .dashboard-career-card,
+  .dashboard-box,
+  .quick-card,
+  .action-grid button
+):hover {
+  background: #192940 !important;
+  border-color: #3b82f6 !important;
+}
+
+/* HEADINGS */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-stat-card strong,
+  .dashboard-section-heading h2,
+  .dashboard-career-card h3,
+  .roadmap-card-left h3,
+  .insight-heading h3,
+  .dashboard-actions h2,
+  .action-grid strong,
+  .dashboard-box h3
+) {
+  color: var(--dash-text) !important;
+}
+
+/* SECONDARY TEXT */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-welcome p,
+  .dashboard-stat-card span,
+  .dashboard-section-heading p,
+  .roadmap-card-left p,
+  .roadmap-mini-label,
+  .roadmap-progress-top,
+  .roadmap-progress-bottom span,
+  .section-label,
+  .action-grid small,
+  .dashboard-box p,
+  .progress-card p,
+  .quick-card p,
+  .empty-text
+) {
+  color: var(--dash-muted) !important;
+  opacity: 1 !important;
+}
+
+/* ICONS */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .stat-icon,
+  .box-icon,
+  .roadmap-career-icon,
+  .career-mini-icon
+) {
+  background: #1d304c !important;
+  border-color: #294363 !important;
+}
+
+/* ROADMAP DROPDOWN */
+
+html[data-theme="dark"] .dashboard-section-heading select {
+  background: #131e32 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #334155 !important;
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] .dashboard-section-heading select option {
+  background: #131e32 !important;
+  color: #f1f5f9 !important;
+}
+
+/* PROGRESS BARS */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-progress-bar,
+  .mini-progress,
+  .mini-match-bar
+) {
+  background: #26354d !important;
+}
+
+html[data-theme="dark"] .dashboard-page :is(
+  .dashboard-progress-fill,
+  .mini-progress div,
+  .mini-match-bar div
+) {
+  background: linear-gradient(
+    90deg, #2563eb, #22d3ee
+  ) !important;
+}
+
+html[data-theme="dark"] .roadmap-progress-top strong {
+  color: #60a5fa !important;
+}
+
+/* INTERESTS AND STRENGTHS */
+
+html[data-theme="dark"] .dashboard-page .tag-container span {
+  background: #1d304c !important;
+  color: #93c5fd !important;
+  border: 1px solid #294363 !important;
+  opacity: 1 !important;
+}
+
+/* ACTION LINKS */
+
+html[data-theme="dark"] .dashboard-page :is(
+  .view-all-btn,
+  .roadmap-progress-bottom button,
+  .dashboard-career-card button,
+  .box-header button,
+  .quick-card span
+) {
+  color: #60a5fa !important;
+}
+
+/* FOOTER */
+
+html[data-theme="dark"] .dashboard-footer {
+  background: transparent !important;
+  border-color: #26354d !important;
+  color: #94a3b8 !important;
+  opacity: 1;
+}
+
+html[data-theme="dark"] .dashboard-footer strong {
+  color: #60a5fa !important;
+}
+
+/* SMOOTH THEME TRANSITION */
+
+.dashboard-page,
+.dashboard-nav,
+.dashboard-stat-card,
+.dashboard-welcome,
+.dashboard-roadmap-card,
+.dashboard-career-card,
+.insight-box,
+.action-grid button {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* DASHBOARD LIGHT MODE CORRECTIONS */
+
+html[data-theme="light"] .dashboard-page :is(
+  .dashboard-roadmap-card,
+  .action-grid button
+) {
+  background: #ffffff !important;
+  color: #172554 !important;
+  border: 1px solid #dbe5f5 !important;
+  box-shadow: 0 8px 28px rgba(37,99,235,0.06);
+}
+
+html[data-theme="light"] .dashboard-section-heading select,
+html[data-theme="light"] .dashboard-section-heading select option {
+  background: #ffffff !important;
+  color: #172554 !important;
+  border-color: #dbe5f5 !important;
+}
+
+html[data-theme="light"] .dashboard-page :is(
+  .roadmap-mini-label,
+  .roadmap-card-left p,
+  .roadmap-progress-top,
+  .roadmap-progress-bottom span,
+  .dashboard-section-heading p
+) {
+  color: #64748b !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="light"] .roadmap-progress-top strong,
+html[data-theme="light"] .roadmap-progress-bottom button {
+  color: #2563eb !important;
+}
+
+html[data-theme="light"] .dashboard-progress-bar {
+  background: #e2e8f0 !important;
+}
+
+html[data-theme="light"] .dashboard-progress-fill {
+  background: linear-gradient(
+    90deg, #2563eb, #38bdf8
+  ) !important;
+}

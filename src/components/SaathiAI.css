@@ -1,0 +1,965 @@
+/* =====================================================
+   SAATHI AI
+   Completely isolated CSS
+===================================================== */
+
+.ss-wrapper {
+  width: 100%;
+  margin-top: 55px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.ss-wrapper *,
+.ss-wrapper *::before,
+.ss-wrapper *::after {
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.ss-header {
+  width: 100%;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 22px;
+}
+
+.ss-label {
+  margin-bottom: 8px;
+
+  color: #927cff;
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.ss-header h2 {
+  margin: 0;
+
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ss-header h2 span {
+  color: #927cff;
+}
+
+.ss-header p {
+  margin: 8px 0 0;
+
+  color: rgba(255,255,255,0.55);
+
+  font-size: 14px;
+}
+
+.ss-online {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 8px 13px;
+
+  border-radius: 50px;
+
+  border: 1px solid rgba(70,220,150,0.15);
+
+  background: rgba(70,220,150,0.05);
+
+  color: rgba(255,255,255,0.7);
+
+  font-size: 12px;
+}
+
+.ss-online i {
+  width: 7px;
+  height: 7px;
+
+  display: block;
+
+  border-radius: 50%;
+
+  background: #4ade80;
+
+  box-shadow: 0 0 10px rgba(74,222,128,0.7);
+}
+
+
+/* =====================================================
+   MAIN CARD
+===================================================== */
+
+.ss-card {
+  width: 100%;
+  height: 455px;
+
+  display: grid;
+
+  grid-template-columns: 270px minmax(0, 1fr);
+
+  overflow: hidden;
+
+  border-radius: 24px;
+
+  border: 1px solid rgba(145,130,255,0.15);
+
+  background:
+    linear-gradient(
+      135deg,
+      #171533,
+      #090d20
+    );
+
+  box-shadow:
+    0 25px 70px rgba(0,0,0,0.25);
+}
+
+
+/* =====================================================
+   PROFILE
+===================================================== */
+
+.ss-profile {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  padding: 32px 25px;
+
+  border-right:
+    1px solid rgba(255,255,255,0.07);
+
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(110,90,255,0.13),
+      transparent 48%
+    );
+}
+
+.ss-avatar {
+  width: 105px;
+  height: 105px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(150,130,255,0.2);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(120,100,255,0.28),
+      rgba(80,60,180,0.05)
+    );
+
+  box-shadow:
+    0 0 45px rgba(110,90,255,0.16);
+}
+
+.ss-avatar span {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6e5ce9,
+      #3d6fe8
+    );
+
+  font-size: 28px;
+}
+
+.ss-profile h3 {
+  margin: 18px 0 3px;
+
+  font-size: 21px;
+}
+
+.ss-profile > p {
+  margin: 0;
+
+  color: rgba(255,255,255,0.45);
+
+  font-size: 12px;
+}
+
+.ss-focus {
+  width: 100%;
+
+  margin-top: 30px;
+
+  padding: 15px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255,255,255,0.07);
+
+  background: rgba(255,255,255,0.035);
+}
+
+.ss-focus small {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: rgba(255,255,255,0.38);
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.ss-focus strong {
+  display: block;
+
+  color: #ffffff;
+
+  font-size: 12px;
+
+  line-height: 1.4;
+}
+
+
+/* =====================================================
+   CHAT
+===================================================== */
+
+.ss-chat {
+  width: 100%;
+  height: 100%;
+
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  padding: 24px;
+
+  background:
+    rgba(4,8,22,0.22);
+}
+
+
+/* =====================================================
+   MESSAGE AREA
+===================================================== */
+
+.ss-messages {
+  width: 100%;
+
+  height: 285px;
+  min-height: 285px;
+  max-height: 285px;
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  padding: 5px 8px 5px 2px;
+}
+
+.ss-messages::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ss-messages::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background:
+    rgba(150,130,255,0.22);
+}
+
+
+/* =====================================================
+   MESSAGE ROW
+===================================================== */
+
+.ss-row {
+  width: 100%;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  margin-bottom: 14px;
+
+  background: transparent;
+
+  padding: 0;
+}
+
+.ss-row-ai {
+  justify-content: flex-start;
+}
+
+.ss-row-user {
+  justify-content: flex-end;
+}
+
+
+/* =====================================================
+   SMALL AI AVATAR
+===================================================== */
+
+.ss-small-avatar {
+  width: 30px;
+  height: 30px;
+
+  flex: 0 0 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    rgba(110,95,240,0.16);
+
+  border:
+    1px solid rgba(140,120,255,0.14);
+
+  color: #b8adff;
+
+  font-size: 11px;
+}
+
+
+/* =====================================================
+   BUBBLES
+===================================================== */
+
+.ss-bubble {
+  display: block;
+
+  width: fit-content;
+
+  max-width: 70%;
+
+  padding: 12px 15px;
+
+  border-radius: 15px;
+
+  font-size: 13px;
+
+  line-height: 1.55;
+
+  white-space: normal;
+
+  overflow-wrap: break-word;
+
+  word-break: normal;
+}
+
+.ss-bubble-ai {
+  color: rgba(255,255,255,0.82);
+
+  background:
+    rgba(255,255,255,0.055);
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  border-top-left-radius: 5px;
+}
+
+.ss-bubble-user {
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7448ee,
+      #2e65e9
+    );
+
+  border-top-right-radius: 5px;
+
+  box-shadow:
+    0 8px 20px rgba(70,70,220,0.15);
+}
+
+
+/* =====================================================
+   QUICK QUESTIONS
+===================================================== */
+
+.ss-quick {
+  width: 100%;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  padding: 14px 0;
+
+  border-top:
+    1px solid rgba(255,255,255,0.06);
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.06);
+}
+
+.ss-quick button {
+  padding: 8px 12px;
+
+  border-radius: 50px;
+
+  border:
+    1px solid rgba(255,255,255,0.09);
+
+  background:
+    rgba(255,255,255,0.035);
+
+  color: rgba(255,255,255,0.65);
+
+  font-size: 11px;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.ss-quick button:hover {
+  color: #ffffff;
+
+  background:
+    rgba(110,95,255,0.13);
+
+  border-color:
+    rgba(140,120,255,0.25);
+
+  transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   INPUT
+===================================================== */
+
+.ss-input-area {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding-top: 13px;
+}
+
+.ss-input-area input {
+  width: 100%;
+  height: 48px;
+
+  min-width: 0;
+
+  padding: 0 16px;
+
+  border-radius: 13px;
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  outline: none;
+
+  background:
+    rgba(255,255,255,0.045);
+
+  color: #ffffff;
+
+  font-size: 13px;
+}
+
+.ss-input-area input::placeholder {
+  color:
+    rgba(255,255,255,0.32);
+}
+
+.ss-input-area button {
+  width: 48px;
+  height: 48px;
+
+  flex: 0 0 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 13px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6d63ff,
+      #3465ea
+    );
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  cursor: pointer;
+}
+
+.ss-input-area button:hover {
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.ss-actions {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 12px;
+
+  margin-top: 15px;
+}
+
+.ss-actions button {
+  padding: 13px;
+
+  border-radius: 13px;
+
+  border:
+    1px solid rgba(255,255,255,0.08);
+
+  background:
+    rgba(255,255,255,0.035);
+
+  color: rgba(255,255,255,0.7);
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.ss-actions button:hover {
+  background:
+    rgba(110,95,255,0.11);
+
+  color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 850px) {
+
+  .ss-card {
+    height: auto;
+
+    min-height: 700px;
+
+    grid-template-columns: 1fr;
+  }
+
+  .ss-profile {
+    height: auto;
+
+    border-right: none;
+
+    border-bottom:
+      1px solid rgba(255,255,255,0.07);
+  }
+
+  .ss-chat {
+    height: 430px;
+  }
+
+  .ss-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+
+  .ss-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .ss-card {
+    border-radius: 18px;
+  }
+
+  .ss-chat {
+    padding: 17px;
+  }
+
+  .ss-quick {
+    flex-wrap: nowrap;
+
+    overflow-x: auto;
+  }
+
+  .ss-quick button {
+    flex-shrink: 0;
+  }
+
+  .ss-bubble {
+    max-width: 82%;
+  }
+}
+
+
+/* =====================================================
+   CAREERSAATHI — SAATHI AI DUAL THEME
+===================================================== */
+
+/* LIGHT MODE */
+
+.ss-wrapper {
+  color-scheme: light;
+
+  --ss-card: #ffffff;
+  --ss-panel: #f8faff;
+  --ss-soft: #eff6ff;
+  --ss-input: #f8faff;
+  --ss-text: #172554;
+  --ss-muted: #64748b;
+  --ss-primary: #2563eb;
+  --ss-border: #dbe5f5;
+  --ss-hover: #dbeafe;
+  --ss-glow: rgba(37, 99, 235, 0.12);
+  --ss-shadow: 0 15px 45px rgba(37, 99, 235, 0.08);
+  --ss-success-bg: #f0fdf4;
+  --ss-success-text: #166534;
+  --ss-success-border: #bbf7d0;
+
+  color: var(--ss-text) !important;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] .ss-wrapper {
+  color-scheme: dark;
+
+  --ss-card: #131e32;
+  --ss-panel: #0f192b;
+  --ss-soft: #17263e;
+  --ss-input: #0f192b;
+  --ss-text: #f1f5f9;
+  --ss-muted: #94a3b8;
+  --ss-primary: #60a5fa;
+  --ss-border: #26354d;
+  --ss-hover: #1d3555;
+  --ss-glow: rgba(37, 99, 235, 0.16);
+  --ss-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  --ss-success-bg: #102c26;
+  --ss-success-text: #86efac;
+  --ss-success-border: #166534;
+}
+
+/* HEADER */
+
+.ss-wrapper .ss-label {
+  color: var(--ss-primary) !important;
+}
+
+.ss-wrapper .ss-header h2 {
+  color: var(--ss-text) !important;
+}
+
+.ss-wrapper .ss-header h2 span {
+  color: var(--ss-primary) !important;
+}
+
+.ss-wrapper .ss-header p {
+  color: var(--ss-muted) !important;
+}
+
+.ss-wrapper .ss-online {
+  background: var(--ss-success-bg) !important;
+  border-color: var(--ss-success-border) !important;
+  color: var(--ss-success-text) !important;
+}
+
+.ss-wrapper .ss-online i {
+  background: #22c55e;
+}
+
+/* MAIN CARD */
+
+.ss-wrapper .ss-card {
+  background: var(--ss-card) !important;
+  border-color: var(--ss-border) !important;
+  box-shadow: var(--ss-shadow) !important;
+
+  height: auto;
+  min-height: 455px;
+}
+
+/* AI PROFILE */
+
+.ss-wrapper .ss-profile {
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      var(--ss-glow),
+      transparent 50%
+    ),
+    var(--ss-panel) !important;
+
+  border-color: var(--ss-border) !important;
+}
+
+.ss-wrapper .ss-avatar {
+  background: var(--ss-soft) !important;
+  border-color: var(--ss-border) !important;
+
+  box-shadow:
+    0 0 35px var(--ss-glow) !important;
+}
+
+.ss-wrapper .ss-avatar span {
+  background: linear-gradient(
+    135deg, #2563eb, #0891b2
+  ) !important;
+
+  color: #ffffff !important;
+}
+
+.ss-wrapper .ss-profile h3 {
+  color: var(--ss-text) !important;
+}
+
+.ss-wrapper .ss-profile > p {
+  color: var(--ss-muted) !important;
+}
+
+/* CURRENT CAREER FOCUS */
+
+.ss-wrapper .ss-focus {
+  background: var(--ss-soft) !important;
+  border-color: var(--ss-border) !important;
+}
+
+.ss-wrapper .ss-focus small {
+  color: var(--ss-muted) !important;
+}
+
+.ss-wrapper .ss-focus strong {
+  color: var(--ss-text) !important;
+}
+
+/* CHAT CONTAINER */
+
+.ss-wrapper .ss-chat {
+  background: var(--ss-card) !important;
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+}
+
+/* CHAT MESSAGES */
+
+.ss-wrapper .ss-messages {
+  scrollbar-color:
+    var(--ss-border)
+    transparent;
+
+  scroll-behavior: smooth;
+}
+
+.ss-wrapper .ss-messages::-webkit-scrollbar-thumb {
+  background: var(--ss-border) !important;
+}
+
+.ss-wrapper .ss-small-avatar {
+  background: var(--ss-soft) !important;
+  border-color: var(--ss-border) !important;
+  color: var(--ss-primary) !important;
+}
+
+/* AI MESSAGE */
+
+.ss-wrapper .ss-bubble-ai {
+  background: var(--ss-soft) !important;
+  border-color: var(--ss-border) !important;
+  color: var(--ss-text) !important;
+}
+
+/* USER MESSAGE */
+
+.ss-wrapper .ss-bubble-user {
+  background: linear-gradient(
+    135deg, #1d4ed8, #0369a1
+  ) !important;
+
+  color: #ffffff !important;
+
+  box-shadow:
+    0 6px 18px rgba(37, 99, 235, 0.15);
+}
+
+.ss-wrapper .ss-bubble {
+  overflow-wrap: anywhere;
+}
+
+/* QUICK QUESTIONS */
+
+.ss-wrapper .ss-quick {
+  border-color: var(--ss-border) !important;
+}
+
+.ss-wrapper .ss-quick button {
+  background: var(--ss-soft) !important;
+  border-color: var(--ss-border) !important;
+  color: var(--ss-muted) !important;
+}
+
+.ss-wrapper .ss-quick button:hover {
+  background: var(--ss-hover) !important;
+  border-color: var(--ss-primary) !important;
+  color: var(--ss-primary) !important;
+}
+
+/* MESSAGE INPUT */
+
+.ss-wrapper .ss-input-area input {
+  background: var(--ss-input) !important;
+  border-color: var(--ss-border) !important;
+  color: var(--ss-text) !important;
+}
+
+.ss-wrapper .ss-input-area input::placeholder {
+  color: var(--ss-muted) !important;
+}
+
+.ss-wrapper .ss-input-area input:focus {
+  border-color: var(--ss-primary) !important;
+
+  box-shadow:
+    0 0 0 3px var(--ss-glow);
+}
+
+.ss-wrapper .ss-input-area button {
+  background: linear-gradient(
+    135deg, #2563eb, #0369a1
+  ) !important;
+
+  color: #ffffff !important;
+}
+
+.ss-wrapper .ss-input-area button:hover {
+  background: linear-gradient(
+    135deg, #1d4ed8, #075985
+  ) !important;
+}
+
+/* ACTION BUTTONS */
+
+.ss-wrapper .ss-actions button {
+  background: var(--ss-card) !important;
+  border-color: var(--ss-border) !important;
+  color: var(--ss-text) !important;
+}
+
+.ss-wrapper .ss-actions button:hover {
+  background: var(--ss-hover) !important;
+  border-color: var(--ss-primary) !important;
+  color: var(--ss-primary) !important;
+}
+
+/* ACCESSIBILITY */
+
+.ss-wrapper button:focus-visible {
+  outline: 2px solid var(--ss-primary);
+  outline-offset: 3px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+  .ss-wrapper .ss-card {
+    height: auto;
+    min-height: 0;
+  }
+
+  .ss-wrapper .ss-profile {
+    border-bottom-color:
+      var(--ss-border) !important;
+  }
+
+  .ss-wrapper .ss-chat {
+    height: auto;
+  }
+}
+
+@media (max-width: 550px) {
+  .ss-wrapper .ss-header h2 {
+    font-size: 25px;
+  }
+
+  .ss-wrapper .ss-input-area input {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ss-wrapper *,
+  .ss-wrapper *::before,
+  .ss-wrapper *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* END — SAATHI AI DUAL THEME */

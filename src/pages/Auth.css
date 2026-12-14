@@ -1,0 +1,366 @@
+
+/* ==========================================
+   CAREERSAATHI — AUTH THEME SYSTEM
+========================================== */
+
+.auth-page {
+  color-scheme: light;
+
+  --auth-bg: #f3f6ff;
+  --auth-card: #ffffff;
+  --auth-text: #172554;
+  --auth-muted: #64748b;
+  --auth-label: #334155;
+  --auth-primary: #2563eb;
+  --auth-border: #dbe5f5;
+  --auth-input: #f8faff;
+  --auth-focus: #ffffff;
+  --auth-placeholder: #64748b;
+  --auth-glow: rgba(96, 165, 250, 0.22);
+  --auth-shadow: rgba(37, 99, 235, 0.12);
+  --auth-error-bg: #fef2f2;
+  --auth-error-text: #b91c1c;
+  --auth-error-border: #fecaca;
+}
+
+/* ==========================================
+   DARK MODE VARIABLES
+========================================== */
+
+html[data-theme="dark"] .auth-page {
+  color-scheme: dark;
+
+  --auth-bg: #080f20;
+  --auth-card: #131e32;
+  --auth-text: #f1f5f9;
+  --auth-muted: #94a3b8;
+  --auth-label: #cbd5e1;
+  --auth-primary: #60a5fa;
+  --auth-border: #26354d;
+  --auth-input: #0f192b;
+  --auth-focus: #17263e;
+  --auth-placeholder: #94a3b8;
+  --auth-glow: rgba(37, 99, 235, 0.16);
+  --auth-shadow: rgba(0, 0, 0, 0.30);
+  --auth-error-bg: #351c25;
+  --auth-error-text: #fca5a5;
+  --auth-error-border: #7f1d1d;
+}
+
+/* ==========================================
+   PAGE BACKGROUND
+========================================== */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+
+  background:
+    radial-gradient(
+      circle at 50% 10%,
+      var(--auth-glow),
+      transparent 42%
+    ),
+    var(--auth-bg);
+
+  color: var(--auth-text);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.auth-page *,
+.auth-page *::before,
+.auth-page *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   AUTH CARD
+========================================== */
+
+.auth-page .auth-card {
+  width: 430px;
+  max-width: 100%;
+  padding: 40px;
+  border-radius: 24px;
+
+  background: var(--auth-card);
+  border: 1px solid var(--auth-border);
+
+  box-shadow:
+    0 25px 70px var(--auth-shadow);
+
+  backdrop-filter: blur(20px);
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.auth-page .auth-logo {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  color: var(--auth-text);
+}
+
+.auth-page .auth-logo span {
+  color: var(--auth-primary);
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.auth-page .auth-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-page .auth-heading h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: var(--auth-text);
+}
+
+.auth-page .auth-heading p {
+  color: var(--auth-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.auth-page .auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-page .auth-card label {
+  color: var(--auth-label);
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+/* ==========================================
+   INPUT FIELDS
+========================================== */
+
+.auth-page .auth-card input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  margin-bottom: 18px;
+
+  border-radius: 11px;
+  border: 1px solid var(--auth-border);
+
+  background: var(--auth-input);
+  color: var(--auth-text);
+
+  font-size: 14px;
+  outline: none;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.auth-page .auth-card input:focus {
+  border-color: var(--auth-primary);
+  background: var(--auth-focus);
+
+  box-shadow:
+    0 0 0 3px rgba(96, 165, 250, 0.12);
+}
+
+.auth-page .auth-card input::placeholder {
+  color: var(--auth-placeholder);
+}
+
+/* ==========================================
+   BROWSER AUTOFILL
+========================================== */
+
+.auth-page .auth-card input:-webkit-autofill,
+.auth-page .auth-card input:-webkit-autofill:hover,
+.auth-page .auth-card input:-webkit-autofill:focus {
+  -webkit-box-shadow:
+    0 0 0 1000px var(--auth-input) inset !important;
+
+  -webkit-text-fill-color:
+    var(--auth-text) !important;
+
+  caret-color: var(--auth-text);
+}
+
+/* ==========================================
+   ERROR MESSAGE
+========================================== */
+
+.auth-page .auth-error {
+  padding: 12px 14px;
+  margin-bottom: 16px;
+
+  background: var(--auth-error-bg);
+  color: var(--auth-error-text);
+
+  border: 1px solid var(--auth-error-border);
+  border-radius: 10px;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   LOGIN AND SIGNUP BUTTON
+========================================== */
+
+.auth-page .auth-submit {
+  min-height: 50px;
+  margin-top: 5px;
+
+  border: none;
+  border-radius: 12px;
+
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1d4ed8,
+      #0369a1
+    );
+
+  transition: 0.3s ease;
+}
+
+.auth-page .auth-submit:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #0369a1
+    );
+
+  box-shadow:
+    0 12px 30px rgba(37, 99, 235, 0.22);
+}
+
+.auth-page .auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ==========================================
+   LOGIN / SIGNUP SWITCH
+========================================== */
+
+.auth-page .auth-switch {
+  text-align: center;
+  color: var(--auth-muted);
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.auth-page .auth-switch a {
+  color: var(--auth-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-page .auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   BACK TO HOMEPAGE
+========================================== */
+
+.auth-page .back-home {
+  display: block;
+  margin: 20px auto 0;
+
+  border: none;
+  background: transparent;
+
+  color: var(--auth-muted);
+
+  cursor: pointer;
+  font-size: 12px;
+
+  transition: color 0.2s ease;
+}
+
+.auth-page .back-home:hover {
+  color: var(--auth-primary);
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.auth-page button:focus-visible,
+.auth-page a:focus-visible {
+  outline: 2px solid var(--auth-primary);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+  .auth-page {
+    padding: 18px;
+  }
+
+  .auth-page .auth-card {
+    padding: 28px 22px;
+    border-radius: 20px;
+  }
+
+  .auth-page .auth-heading h1 {
+    font-size: 25px;
+  }
+
+  .auth-page .auth-logo {
+    font-size: 22px;
+  }
+
+  .auth-page .auth-card input {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-page,
+  .auth-page * {
+    transition: none !important;
+  }
+}
+
+/* ==========================================
+   END — AUTH THEME SYSTEM
+========================================== */

@@ -1,0 +1,687 @@
+.avatar-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(5, 7, 15, 0.78);
+  backdrop-filter: blur(18px);
+
+  animation: avatarOverlayIn 0.25s ease;
+}
+
+@keyframes avatarOverlayIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.avatar-modal {
+  width: min(1080px, 100%);
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  position: relative;
+
+  padding: 34px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      rgba(124, 58, 237, 0.18),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(34, 211, 238, 0.12),
+      transparent 25%
+    ),
+    rgba(13, 15, 27, 0.97);
+
+  box-shadow:
+    0 40px 120px rgba(0, 0, 0, 0.6),
+    0 0 80px rgba(124, 58, 237, 0.12);
+
+  color: white;
+
+  animation: avatarModalIn 0.35s ease;
+}
+
+@keyframes avatarModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.avatar-close {
+  position: absolute;
+
+  top: 18px;
+  right: 20px;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #cbd5e1;
+
+  font-size: 28px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.avatar-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  transform: rotate(90deg);
+}
+
+.avatar-modal-header {
+  text-align: center;
+
+  max-width: 700px;
+
+  margin: 0 auto 30px;
+}
+
+.avatar-modal-badge {
+  display: inline-flex;
+
+  padding: 7px 14px;
+
+  border-radius: 999px;
+
+  border: 1px solid rgba(167, 139, 250, 0.25);
+
+  background: rgba(124, 58, 237, 0.1);
+
+  color: #c4b5fd;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1px;
+}
+
+.avatar-modal-header h2 {
+  margin: 16px 0 10px;
+
+  font-size: clamp(28px, 4vw, 42px);
+
+  line-height: 1.1;
+
+  letter-spacing: -1.5px;
+}
+
+.avatar-modal-header h2 span {
+  background: linear-gradient(
+    90deg,
+    #a78bfa,
+    #22d3ee
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.avatar-modal-header p {
+  margin: 0;
+
+  color: #94a3b8;
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.avatar-grid {
+  display: grid;
+
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+
+  gap: 15px;
+}
+
+.avatar-card {
+  position: relative;
+
+  padding: 0;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: white;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+
+  animation: avatarCardIn 0.45s ease both;
+  animation-delay: var(--avatar-delay);
+}
+
+@keyframes avatarCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.avatar-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(167, 139, 250, 0.4);
+
+  background: rgba(255, 255, 255, 0.06);
+
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.25),
+    0 0 30px rgba(124, 58, 237, 0.08);
+}
+
+.avatar-card.selected {
+  border-color: #8b5cf6;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(124, 58, 237, 0.18),
+      rgba(34, 211, 238, 0.08)
+    );
+
+  box-shadow:
+    0 0 0 2px rgba(139, 92, 246, 0.18),
+    0 18px 45px rgba(124, 58, 237, 0.15);
+}
+
+.avatar-image-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 0.92;
+
+  overflow: hidden;
+
+  background: #111827;
+}
+
+.avatar-image-wrap img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition: transform 0.4s ease;
+}
+
+.avatar-card:hover .avatar-image-wrap img {
+  transform: scale(1.04);
+}
+
+.avatar-card-info {
+  padding: 13px 12px 16px;
+}
+
+.avatar-card-info strong {
+  display: block;
+
+  color: #f8fafc;
+
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.avatar-card-info span {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.avatar-radio {
+  position: absolute;
+
+  right: 10px;
+  top: 10px;
+
+  width: 25px;
+  height: 25px;
+
+  display: grid;
+  place-items: center;
+
+  border: 2px solid rgba(255, 255, 255, 0.65);
+
+  border-radius: 50%;
+
+  background: rgba(8, 10, 20, 0.6);
+
+  color: white;
+
+  font-size: 13px;
+
+  transition: 0.25s ease;
+}
+
+.avatar-card.selected .avatar-radio {
+  border-color: #8b5cf6;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #06b6d4
+  );
+
+  box-shadow: 0 0 18px rgba(124, 58, 237, 0.45);
+}
+
+.avatar-error {
+  margin-top: 18px;
+
+  padding: 12px 16px;
+
+  border: 1px solid rgba(248, 113, 113, 0.2);
+
+  border-radius: 12px;
+
+  background: rgba(239, 68, 68, 0.08);
+
+  color: #fca5a5;
+
+  text-align: center;
+
+  font-size: 13px;
+}
+
+.avatar-modal-footer {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 12px;
+
+  margin-top: 28px;
+}
+
+.avatar-cancel,
+.avatar-save {
+  min-height: 46px;
+
+  padding: 0 22px;
+
+  border-radius: 13px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.avatar-cancel {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  background: rgba(255, 255, 255, 0.05);
+
+  color: #cbd5e1;
+}
+
+.avatar-cancel:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: white;
+}
+
+.avatar-save {
+  border: 0;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #2563eb
+  );
+
+  color: white;
+
+  box-shadow:
+    0 10px 30px rgba(124, 58, 237, 0.25);
+}
+
+.avatar-save:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 14px 35px rgba(124, 58, 237, 0.35);
+}
+
+.avatar-save:disabled,
+.avatar-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .avatar-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .avatar-modal-overlay {
+    padding: 10px;
+  }
+
+  .avatar-modal {
+    padding: 24px 16px;
+
+    border-radius: 22px;
+
+    max-height: 94vh;
+  }
+
+  .avatar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+  }
+
+  .avatar-card-info {
+    padding: 10px;
+  }
+
+  .avatar-card-info strong {
+    font-size: 12px;
+  }
+
+  .avatar-card-info span {
+    font-size: 10px;
+  }
+
+  .avatar-modal-footer {
+    flex-direction: column-reverse;
+  }
+
+  .avatar-cancel,
+  .avatar-save {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avatar-modal-overlay,
+  .avatar-modal,
+  .avatar-card {
+    animation: none;
+  }
+
+  .avatar-card,
+  .avatar-image-wrap img,
+  .avatar-close,
+  .avatar-save {
+    transition: none;
+  }
+}
+
+
+/* =====================================================
+   CAREERSAATHI — AVATAR PICKER DUAL THEME
+===================================================== */
+
+/* LIGHT MODE */
+
+.avatar-modal-overlay {
+  --av-overlay: rgba(15, 23, 42, 0.55);
+  --av-bg: #ffffff;
+  --av-card: #f8faff;
+  --av-soft: #eff6ff;
+  --av-text: #172554;
+  --av-muted: #64748b;
+  --av-primary: #2563eb;
+  --av-border: #dbe5f5;
+  --av-hover: #e0edff;
+  --av-selected: #dbeafe;
+  --av-glow: rgba(37, 99, 235, 0.10);
+  --av-shadow: rgba(15, 23, 42, 0.18);
+  --av-error-bg: #fef2f2;
+  --av-error-text: #b91c1c;
+  --av-error-border: #fecaca;
+}
+
+/* DARK MODE */
+
+html[data-theme="dark"] .avatar-modal-overlay {
+  --av-overlay: rgba(0, 0, 0, 0.72);
+  --av-bg: #131e32;
+  --av-card: #0f192b;
+  --av-soft: #17263e;
+  --av-text: #f1f5f9;
+  --av-muted: #94a3b8;
+  --av-primary: #60a5fa;
+  --av-border: #26354d;
+  --av-hover: #1d3555;
+  --av-selected: #1e3a5f;
+  --av-glow: rgba(37, 99, 235, 0.12);
+  --av-shadow: rgba(0, 0, 0, 0.45);
+  --av-error-bg: #351c25;
+  --av-error-text: #fca5a5;
+  --av-error-border: #7f1d1d;
+}
+
+/* MODAL OVERLAY */
+
+.avatar-modal-overlay {
+  background: var(--av-overlay) !important;
+}
+
+/* MAIN MODAL */
+
+.avatar-modal-overlay .avatar-modal {
+  background:
+    radial-gradient(
+      circle at 10% 0%,
+      var(--av-glow),
+      transparent 35%
+    ),
+    var(--av-bg) !important;
+
+  color: var(--av-text) !important;
+  border-color: var(--av-border) !important;
+
+  box-shadow:
+    0 30px 90px var(--av-shadow) !important;
+
+  scrollbar-color:
+    var(--av-border)
+    var(--av-bg);
+}
+
+/* CLOSE BUTTON */
+
+.avatar-modal-overlay .avatar-close {
+  background: var(--av-soft) !important;
+  color: var(--av-muted) !important;
+  border-color: var(--av-border) !important;
+}
+
+.avatar-modal-overlay .avatar-close:hover {
+  background: var(--av-hover) !important;
+  color: var(--av-primary) !important;
+}
+
+/* HEADER */
+
+.avatar-modal-overlay .avatar-modal-badge {
+  background: var(--av-soft) !important;
+  color: var(--av-primary) !important;
+  border-color: var(--av-border) !important;
+}
+
+.avatar-modal-overlay .avatar-modal-header h2 {
+  color: var(--av-text) !important;
+}
+
+.avatar-modal-overlay .avatar-modal-header h2 span {
+  background: linear-gradient(
+    90deg,
+    var(--av-primary),
+    #0891b2
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.avatar-modal-overlay .avatar-modal-header p {
+  color: var(--av-muted) !important;
+}
+
+/* AVATAR CARDS */
+
+.avatar-modal-overlay .avatar-card {
+  background: var(--av-card) !important;
+  color: var(--av-text) !important;
+  border-color: var(--av-border) !important;
+}
+
+.avatar-modal-overlay .avatar-card:hover {
+  background: var(--av-hover) !important;
+  border-color: var(--av-primary) !important;
+
+  box-shadow:
+    0 10px 25px var(--av-glow) !important;
+}
+
+.avatar-modal-overlay .avatar-card.selected {
+  background: var(--av-selected) !important;
+  border-color: var(--av-primary) !important;
+
+  box-shadow:
+    0 0 0 2px var(--av-glow) !important;
+}
+
+/* AVATAR IMAGE */
+
+.avatar-modal-overlay .avatar-image-wrap {
+  background: var(--av-soft) !important;
+}
+
+/* AVATAR INFORMATION */
+
+.avatar-modal-overlay .avatar-card-info strong {
+  color: var(--av-text) !important;
+}
+
+.avatar-modal-overlay .avatar-card-info span {
+  color: var(--av-muted) !important;
+}
+
+/* SELECTED INDICATOR */
+
+.avatar-modal-overlay .avatar-radio {
+  background: rgba(15, 23, 42, 0.65);
+  color: #ffffff;
+}
+
+.avatar-modal-overlay .avatar-card.selected .avatar-radio {
+  background: linear-gradient(
+    135deg, #2563eb, #0891b2
+  ) !important;
+
+  border-color: #60a5fa !important;
+
+  box-shadow:
+    0 0 15px var(--av-glow) !important;
+}
+
+/* ERROR MESSAGE */
+
+.avatar-modal-overlay .avatar-error {
+  background: var(--av-error-bg) !important;
+  color: var(--av-error-text) !important;
+  border-color: var(--av-error-border) !important;
+}
+
+/* CANCEL BUTTON */
+
+.avatar-modal-overlay .avatar-cancel {
+  background: var(--av-soft) !important;
+  color: var(--av-text) !important;
+  border-color: var(--av-border) !important;
+}
+
+.avatar-modal-overlay .avatar-cancel:hover {
+  background: var(--av-hover) !important;
+  color: var(--av-primary) !important;
+}
+
+/* SAVE BUTTON */
+
+.avatar-modal-overlay .avatar-save {
+  background: linear-gradient(
+    135deg, #2563eb, #0369a1
+  ) !important;
+
+  color: #ffffff !important;
+
+  box-shadow:
+    0 8px 25px var(--av-glow) !important;
+}
+
+.avatar-modal-overlay .avatar-save:hover:not(:disabled) {
+  background: linear-gradient(
+    135deg, #1d4ed8, #075985
+  ) !important;
+}
+
+.avatar-modal-overlay button:focus-visible {
+  outline: 2px solid var(--av-primary);
+  outline-offset: 3px;
+}
+
+/* END — AVATAR PICKER DUAL THEME */

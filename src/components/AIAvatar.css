@@ -1,0 +1,527 @@
+.saathi-container {
+  position: relative;
+  width: 420px;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* AVATAR */
+
+.saathi-avatar {
+  width: 245px;
+  height: 310px;
+  border-radius: 130px 130px 40px 40px;
+  background: linear-gradient(
+    145deg,
+    #151b34,
+    #090e1e
+  );
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,0.5),
+    inset 0 0 50px rgba(139,92,246,0.15);
+
+  animation: saathiFloat 4s ease-in-out infinite;
+
+  transition: 0.3s;
+}
+
+.saathi-avatar:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.saathi-avatar.active {
+  box-shadow:
+    0 0 60px rgba(124,58,237,0.35),
+    inset 0 0 50px rgba(34,211,238,0.12);
+}
+
+.avatar-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+
+  background: #7c3aed;
+
+  filter: blur(100px);
+
+  opacity: 0.28;
+
+  z-index: -1;
+}
+
+/* FACE */
+
+.avatar-head {
+  width: 140px;
+  height: 170px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      145deg,
+      #e5efff,
+      #8da2c8
+    );
+
+  position: relative;
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,0.35);
+}
+
+.avatar-eyes {
+  position: absolute;
+
+  top: 62px;
+  left: 30px;
+  right: 30px;
+
+  display: flex;
+  justify-content: space-between;
+}
+
+.avatar-eyes span {
+  width: 14px;
+  height: 19px;
+
+  background: #11182b;
+
+  border-radius: 50%;
+
+  animation: blink 5s infinite;
+}
+
+.avatar-smile {
+  position: absolute;
+
+  width: 32px;
+  height: 15px;
+
+  bottom: 37px;
+  left: 54px;
+
+  border-bottom: 3px solid #27344f;
+
+  border-radius: 50%;
+}
+
+/* HAND */
+
+.avatar-hand {
+  position: absolute;
+
+  right: -22px;
+  top: 60px;
+
+  font-size: 43px;
+
+  animation: wave 2s ease-in-out infinite;
+}
+
+/* PREVIEW */
+
+.saathi-preview {
+  position: absolute;
+
+  right: -35px;
+  bottom: 35px;
+
+  width: 240px;
+
+  padding: 15px;
+
+  display: flex;
+  gap: 10px;
+
+  background: rgba(12,18,35,0.94);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  border-radius: 16px;
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.35);
+}
+
+.online-dot {
+  width: 9px;
+  height: 9px;
+
+  margin-top: 5px;
+
+  border-radius: 50%;
+
+  background: #22d3ee;
+
+  box-shadow:
+    0 0 12px #22d3ee;
+}
+
+.saathi-preview strong {
+  font-size: 14px;
+}
+
+.saathi-preview p {
+  color: #9da8bd;
+
+  font-size: 12px;
+
+  margin-top: 5px;
+}
+
+/* CHAT */
+
+.saathi-chat {
+  position: absolute;
+
+  right: -50px;
+  top: 20px;
+
+  width: 370px;
+  height: 500px;
+
+  background: rgba(9,14,30,0.97);
+
+  border:
+    1px solid rgba(255,255,255,0.12);
+
+  border-radius: 22px;
+
+  backdrop-filter: blur(20px);
+
+  box-shadow:
+    0 30px 100px rgba(0,0,0,0.6);
+
+  overflow: hidden;
+
+  z-index: 20;
+
+  animation: chatOpen 0.25s ease;
+}
+
+/* HEADER */
+
+.chat-header {
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 15px 18px;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.header-avatar {
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #06b6d4
+    );
+}
+
+.chat-header strong {
+  display: block;
+  font-size: 14px;
+}
+
+.chat-header span {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+
+  color: #8d99b0;
+
+  font-size: 11px;
+
+  margin-top: 3px;
+}
+
+.chat-header i {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+}
+
+.close-chat {
+  margin-left: auto;
+
+  border: none;
+
+  background: transparent;
+
+  color: #8994aa;
+
+  font-size: 25px;
+
+  cursor: pointer;
+}
+
+/* MESSAGES */
+
+.chat-messages {
+  height: 315px;
+
+  overflow-y: auto;
+
+  padding: 18px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.message {
+  max-width: 82%;
+
+  padding: 11px 14px;
+
+  border-radius: 14px;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+.ai-message {
+  align-self: flex-start;
+
+  background: rgba(255,255,255,0.06);
+
+  color: #dbe3f3;
+
+  border-bottom-left-radius: 4px;
+}
+
+.user-message {
+  align-self: flex-end;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color: white;
+
+  border-bottom-right-radius: 4px;
+}
+
+/* TYPING */
+
+.typing {
+  display: flex;
+
+  gap: 4px;
+}
+
+.typing span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #9ca8bf;
+
+  animation: typing 1s infinite;
+}
+
+.typing span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.typing span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* QUICK ACTIONS */
+
+.quick-actions {
+  display: flex;
+
+  gap: 7px;
+
+  padding: 8px 14px;
+}
+
+.quick-actions button {
+  border:
+    1px solid rgba(255,255,255,0.1);
+
+  background:
+    rgba(255,255,255,0.04);
+
+  color: #b7c1d5;
+
+  border-radius: 20px;
+
+  padding: 7px 10px;
+
+  font-size: 10px;
+
+  cursor: pointer;
+}
+
+/* INPUT */
+
+.chat-input {
+  position: absolute;
+
+  bottom: 0;
+
+  left: 0;
+  right: 0;
+
+  height: 62px;
+
+  padding: 10px;
+
+  display: flex;
+
+  gap: 8px;
+
+  background:
+    rgba(255,255,255,0.025);
+
+  border-top:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.chat-input input {
+  flex: 1;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 12px;
+
+  padding: 0 14px;
+
+  background:
+    rgba(255,255,255,0.06);
+
+  color: white;
+}
+
+.chat-input input::placeholder {
+  color: #69758b;
+}
+
+.chat-input button {
+  width: 42px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 17px;
+}
+
+/* ANIMATIONS */
+
+@keyframes saathiFloat {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes blink {
+
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+
+  46% {
+    transform: scaleY(0.1);
+  }
+}
+
+@keyframes wave {
+
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(18deg);
+  }
+}
+
+@keyframes typing {
+
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes chatOpen {
+
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
